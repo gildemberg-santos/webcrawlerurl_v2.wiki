@@ -2,7 +2,7 @@ Esta rota é responsável por coletar todos links do site
 
 ### Request
 ``` Request
-http://localhost:5000/mappingurl?url=<url>&limit=<limit>
+POST http://localhost:5000/mappingurl?url=<url>&limit=<limit>
 ```
 
 ### Headers
