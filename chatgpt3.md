@@ -2,7 +2,7 @@ Esta rota é responsável por coletar informações do site para gerar um prompt
 
 ### Request
 ``` Request
-http://localhost:5000/chatgpt3?url=<url>
+POST http://localhost:5000/chatgpt3?url=<url>
 ```
 
 ### Headers
