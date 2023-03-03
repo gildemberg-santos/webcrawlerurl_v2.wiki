@@ -1,4 +1,4 @@
-Esta rota é responsável por coletar todos links do site
+Esta rota é responsável por coletar todos os links do site
 
 ### Request
 ``` Request
