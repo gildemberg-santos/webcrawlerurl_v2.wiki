@@ -31,7 +31,7 @@ POST https://webcrawlerleadster.herokuapp.com/chatgpt3?url=<url>
 {
     "erro": <msg_erro>,
     "url": <url>,
-    "status_code": 400,
+    "status_code": <code_erro>,
     "ts": 0.00000128
 }
 ``` 
