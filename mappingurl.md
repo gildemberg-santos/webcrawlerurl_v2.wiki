@@ -2,7 +2,7 @@ Esta rota é responsável por coletar todos os links do site
 
 ### Request
 ``` Request
-POST http://localhost:5000/mappingurl?url=<url>&limit=<limit>
+POST https://webcrawlerleadster.herokuapp.com/mappingurl?url=<url>&limit=<limit>
 ```
 
 ### Headers
@@ -36,6 +36,16 @@ POST http://localhost:5000/mappingurl?url=<url>&limit=<limit>
     "erro": <msg_erro>,
     "url": <url>,
     "status_code": 400,
+    "ts": 0.00000128
+}
+``` 
+
+### Response 404
+``` Response
+{
+    "erro": <msg_erro>,
+    "url": <url>,
+    "status_code": 404,
     "ts": 0.00000128
 }
 ``` 
