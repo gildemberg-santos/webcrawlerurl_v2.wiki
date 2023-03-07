@@ -35,17 +35,8 @@ POST https://webcrawlerleadster.herokuapp.com/mappingurl?url=<url>&limit=<limit>
 {
     "erro": <msg_erro>,
     "url": <url>,
-    "status_code": 400,
+    "status_code": <code_erro>,
     "ts": 0.00000128
 }
 ``` 
-
-### Response 404
-``` Response
-{
-    "erro": <msg_erro>,
-    "url": <url>,
-    "status_code": 404,
-    "ts": 0.00000128
-}
 ``` 
