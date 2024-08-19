@@ -1,4 +1,4 @@
-URL: [POST] <http://localhost:4747/e-commerce-sitemap>
+[POST] <http://localhost:4747/e-commerce-sitemap>
 
 Este endpoint permite listar o conteúdo das páginas de um site de e-commerce a partir de um sitemap. Ele aceita um URL de sitemap e padrões de URL para filtrar as páginas e sitemaps desejados.
 Payload
@@ -10,11 +10,9 @@ Payload
 }
 ```
 
-    **url:** (string) URL do sitemap que será utilizado para fazer a listagem.
-
-    **url_pattern:** (string, opcional) Padrão de URL para filtrar as páginas listadas a partir do sitemap.
-
-    **url_sitemap_pattern:** (string, opcional) Padrão de URL para filtrar sitemaps adicionais listados no sitemap principal.
+* **url:** (string) URL do sitemap que será utilizado para fazer a listagem.
+* **url_pattern:** (string, opcional) Padrão de URL para filtrar as páginas listadas a partir do sitemap.
+* **url_sitemap_pattern:** (string, opcional) Padrão de URL para filtrar sitemaps adicionais listados no sitemap principal.
 
 Exemplo de Requisição
 ```json
