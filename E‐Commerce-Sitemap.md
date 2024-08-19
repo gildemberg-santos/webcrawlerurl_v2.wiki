@@ -4,9 +4,9 @@ Este endpoint permite listar o conteúdo das páginas de um site de e-commerce a
 Payload
 ```json
 {
-	"url": "<https://www..com.br/sitemap.xml>",
-	"url_pattern": "<https://www.usaflex.com.br/ac2301**/p>",
-	"url_sitemap_pattern": "<https://www.usaflex.com.br/sitemap/product**.xml>"
+	"url": "<https://www.exemple.com.br/sitemap.xml>",
+	"url_pattern": "<https://www.exemple.com.br/ac2301**/p>",
+	"url_sitemap_pattern": "<https://www.exemple.com.br/sitemap/product**.xml>"
 }
 ```
 
@@ -17,9 +17,9 @@ Payload
 Exemplo de Requisição
 ```json
 {
-	"url": "<https://www.usaflex.com.br/sitemap.xml>",
-	"url_pattern": "<https://www.usaflex.com.br/ac2301**/p>",
-	"url_sitemap_pattern": "<https://www.usaflex.com.br/sitemap/product**.xml>"
+	"url": "<https://www.exemple.com.br/sitemap.xml>",
+	"url_pattern": "<https://www.exemple.com.br/ac2301**/p>",
+	"url_sitemap_pattern": "<https://www.exemple.com.br/sitemap/product**.xml>"
 }
 ```
 Resposta Esperada
@@ -29,19 +29,19 @@ A resposta incluirá uma lista de URLs de páginas ou sitemaps que correspondem 
 {
 	"url": "https://www.usaflex.com.br/sitemap.xml",
 	"urls": [
-		"https://www.usaflex.com.br/ac2301-8-slide-metalizado/p",
-		"https://www.usaflex.com.br/ac2301001-slide-marrom/p",
-		"https://www.usaflex.com.br/ac2301039-chinelo-slide-preto-salto-plataforma-multimateriais/p",
-		"https://www.usaflex.com.br/ac2301036-chinelo-slide-marrom-salto-plataforma-multimateriais/p",
-		"https://www.usaflex.com.br/ac2301015-chinelo-slide-azul-plataforma-couro-texturizado-elastico/p",
-		"https://www.usaflex.com.br/ac2301035-chinelo-slide-verde-plataforma-couro-elastico-canelado/p",
-		"https://www.usaflex.com.br/ac2301040-chinelo-slide-marrom-salto-plataforma-multimateriais/p",
-		"https://www.usaflex.com.br/ac2301043-chinelo-slide-lilas-salto-plataforma-multimateriais/p",
-		"https://www.usaflex.com.br/ac2301044-chinelo-slide-azul-retro-salto-plataforma-multimateriais/p"
+		"https://www.exemple.com.br/ac2301-8-slide-metalizado/p",
+		"https://www.exemple.com.br/ac2301001-slide-marrom/p",
+		"https://www.exemple.com.br/ac2301039-chinelo-slide-preto-salto-plataforma-multimateriais/p",
+		"https://www.exemple.com.br/ac2301036-chinelo-slide-marrom-salto-plataforma-multimateriais/p",
+		"https://www.exemple.com.br/ac2301015-chinelo-slide-azul-plataforma-couro-texturizado-elastico/p",
+		"https://www.exemple.com.br/ac2301035-chinelo-slide-verde-plataforma-couro-elastico-canelado/p",
+		"https://www.exemple.com.br/ac2301040-chinelo-slide-marrom-salto-plataforma-multimateriais/p",
+		"https://www.exemple.com.br/ac2301043-chinelo-slide-lilas-salto-plataforma-multimateriais/p",
+		"https://www.exemple.com.br/ac2301044-chinelo-slide-azul-retro-salto-plataforma-multimateriais/p"
 	],
 	"sitemaps": [
-		"https://www.usaflex.com.br/sitemap/product-0.xml",
-		"https://www.usaflex.com.br/sitemap/product-1.xml"
+		"https://www.exemple.com.br/sitemap/product-0.xml",
+		"https://www.exemple.com.br/sitemap/product-1.xml"
 	]
 }
 ```
