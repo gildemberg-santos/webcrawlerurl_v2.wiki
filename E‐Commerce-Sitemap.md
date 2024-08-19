@@ -4,7 +4,7 @@ Este endpoint permite listar o conteúdo das páginas de um site de e-commerce a
 Payload
 ```json
 {
-	"url": "<https://www.usaflex.com.br/sitemap.xml>",
+	"url": "<https://www..com.br/sitemap.xml>",
 	"url_pattern": "<https://www.usaflex.com.br/ac2301**/p>",
 	"url_sitemap_pattern": "<https://www.usaflex.com.br/sitemap/product**.xml>"
 }
