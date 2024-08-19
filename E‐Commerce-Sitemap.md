@@ -27,7 +27,7 @@ Resposta Esperada
 A resposta incluirá uma lista de URLs de páginas ou sitemaps que correspondem aos padrões fornecidos.
 ```json
 {
-	"url": "https://www.usaflex.com.br/sitemap.xml",
+	"url": "https://www.exemple.com.br/sitemap.xml",
 	"urls": [
 		"https://www.exemple.com.br/ac2301-8-slide-metalizado/p",
 		"https://www.exemple.com.br/ac2301001-slide-marrom/p",
