@@ -2,17 +2,19 @@ URL: [POST] <http://localhost:4747/e-commerce-sitemap>
 
 Este endpoint permite listar o conteúdo das páginas de um site de e-commerce a partir de um sitemap. Ele aceita um URL de sitemap e padrões de URL para filtrar as páginas e sitemaps desejados.
 Payload
+```json
 {
 	"url": "<https://www.usaflex.com.br/sitemap.xml>",
 	"url_pattern": "<https://www.usaflex.com.br/ac2301**/p>",
 	"url_sitemap_pattern": "<https://www.usaflex.com.br/sitemap/product**.xml>"
 }
+```
 
-    url: (string) URL do sitemap que será utilizado para fazer a listagem.
+    **url:** (string) URL do sitemap que será utilizado para fazer a listagem.
 
-    url_pattern: (string, opcional) Padrão de URL para filtrar as páginas listadas a partir do sitemap.
+    **url_pattern:** (string, opcional) Padrão de URL para filtrar as páginas listadas a partir do sitemap.
 
-    url_sitemap_pattern: (string, opcional) Padrão de URL para filtrar sitemaps adicionais listados no sitemap principal.
+    **url_sitemap_pattern:** (string, opcional) Padrão de URL para filtrar sitemaps adicionais listados no sitemap principal.
 
 Exemplo de Requisição
 ```json
@@ -44,4 +46,4 @@ A resposta incluirá uma lista de URLs de páginas ou sitemaps que correspondem 
 		"https://www.usaflex.com.br/sitemap/product-1.xml"
 	]
 }
-``
+```
