@@ -4,9 +4,9 @@ Este endpoint permite listar o conteúdo das páginas de um site de e-commerce a
 Payload
 ```json
 {
-	"url": "<https://www.exemple.com.br/sitemap.xml>",
-	"url_pattern": "<https://www.exemple.com.br/ac2301**/p>",
-	"url_sitemap_pattern": "<https://www.exemple.com.br/sitemap/product**.xml>"
+	"url": "https://www.exemple.com.br/sitemap.xml",
+	"url_pattern": "https://www.exemple.com.br/ac2301**/p",
+	"url_sitemap_pattern": "https://www.exemple.com.br/sitemap/product**.xml"
 }
 ```
 
@@ -17,9 +17,9 @@ Payload
 Exemplo de Requisição
 ```json
 {
-	"url": "<https://www.exemple.com.br/sitemap.xml>",
-	"url_pattern": "<https://www.exemple.com.br/ac2301**/p>",
-	"url_sitemap_pattern": "<https://www.exemple.com.br/sitemap/product**.xml>"
+	"url": "https://www.exemple.com.br/sitemap.xml",
+	"url_pattern": "https://www.exemple.com.br/ac2301**/p",
+	"url_sitemap_pattern": "https://www.exemple.com.br/sitemap/product**.xml"
 }
 ```
 Resposta Esperada
